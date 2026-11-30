@@ -46,4 +46,4 @@ The system provides automatic source code generation for ESP32-based sensor node
 - **Can I log data into other systems?**  
   Watmonitor allows integration with other systems through configurable data upload routes.
 
-For more details and documentation, check out the full [Watmonitor website](#).
+For more details and documentation, check out the full [Watmonitor website](https://your-iot.github.io/Watmonitor/).
