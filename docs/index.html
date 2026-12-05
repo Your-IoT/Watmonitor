@@ -104,9 +104,9 @@
           <li><a href="#about">About</a></li>
           <li><a href="#features">Features</a></li>
           <li><a href="#gallery">Gallery</a></li>
-          <li><a href="https://hladinomer.eu/QR/">QR</a></li>
+       <!---   <li><a href="https://hladinomer.eu/QR/">QR</a></li>
           <li><a href="https://hladinomer.eu/AR/">AR</a></li>
-          <li><a href="https://hladinomer.eu/NFC/">NFC</a></li> 
+          <li><a href="https://hladinomer.eu/NFC/">NFC</a></li> --->
           <li><a href="https://github.com/martinius96/hladinomer-studna-scripty/tree/master/examples/Tools_Integrations">Integrations</a></li>
 <a href="pt/"><img src="https://i.imgur.com/PPmvgjk.png" alt="Portugal flag.png, 2,2kB" title="Portuguese (Brasil)" height="32" width="32"></a>
 <a href="ru/"><img src="https://i.imgur.com/tsafjHK.png" alt="Russia flag.png, 2,2kB" title="Russian" height="32" width="32"></a>
@@ -140,7 +140,7 @@
             <h2>IoT Water level monitoring with <span>Watmonitor webapp</span></h2>
             <p>For households, industry, IoT enthusiasts</p>
             <div class="d-flex">
-              <a href="https://hladinomer.eu/?lang=en" class="btn btn-primary rounded-pill">Try Watmonitor</a>
+           <!---   <a href="https://hladinomer.eu/?lang=en" class="btn btn-primary rounded-pill">Try Watmonitor</a> --->
               <a href="https://github.com/martinius96/hladinomer-studna-scripty/tree/master/examples/Hladinomer/HTTPS" class="btn btn-info rounded-pill">Sensor node examples</a>
               <a href="https://github.com/Your-IoT/Watmonitor/raw/refs/heads/main/Watmonitor_export.zip" class="btn btn-danger rounded-pill">Download</a>
              </div>
@@ -660,8 +660,8 @@ Hardware can be soldered directly to the PCB, or mounted in pin headers for easi
 <div class="faq-content">
 <p>
 <strong>Watmonitor has two JSON API endpoints - accessible via HTTP GET:</strong><br>
-• <a href="https://hladinomer.eu/json_output.php"><strong>json_output.php</strong></a> – provides <strong>the latest known data</strong> (natively used by QR scanner / AR visualization).<br>
-• <a href="https://hladinomer.eu/json_output2.php"><strong>json_output2.php</strong></a> – provides <strong>all recorded data</strong> with the option to enter <strong>GET parameters</strong> to limit the results (from–to), or all from, or all to.<br>
+• json_output.php – provides <strong>the latest known data</strong> (natively used by QR scanner / AR visualization).<br>
+• json_output2.php – provides <strong>all recorded data</strong> with the option to enter <strong>GET parameters</strong> to limit the results (from–to), or all from, or all to.<br>
 <strong>Endpoints allow integration into other automation-enabled systems:</strong>
 Node-RED, Ignition SCADA, NetSuite, AWS IoT Core, ThingsBoard, Grafana, ELK Stack, Power BI, Tableau, Home Assistant...
 Extendable with webhooks for automation (Kafka, IFTTT, n8n, Microsoft Power Automate), or AI.
@@ -704,8 +704,7 @@ Extendable with webhooks for automation (Kafka, IFTTT, n8n, Microsoft Power Auto
 <div class="faq-content">
   <p>
     To send data to Watmonitor, make an HTTP POST request to the host's 
-    <code>data.php</code> file (e.g., 
-    <a href="https://hladinomer.eu/data.php">https://hladinomer.eu/data.php</a>) 
+    <code>data.php</code> file
     using port 80 or 443. Include two parameters: 
     <code>hodnota</code> (water level difference in cm, INT) and 
     <code>token</code> (authorization). 
@@ -763,13 +762,13 @@ Extendable with webhooks for automation (Kafka, IFTTT, n8n, Microsoft Power Auto
 
         <div class="col-lg-2 col-md-3 footer-links">
           <h4>Useful Links</h4>
-          <ul>
+          <!--- <ul>
             <li><a href="https://hladinomer.eu/?lang=en">Watmonitor interface</a></li>
             <li><a href="https://hladinomer.eu/QR/">QR scanner visualisation</a></li>
             <li><a href="https://hladinomer.eu/AR/">AR + well visualisation</a></li>
             <li><a href="https://hladinomer.eu/NFC/">AR + NFC visualisation</a></li>
             <li><a href="https://hladinomer.eu/IBC/">AR + IBC visualisation</a></li>
-          </ul>
+          </ul> !--->
         </div>
 
         <div class="col-lg-2 col-md-3 footer-links">
