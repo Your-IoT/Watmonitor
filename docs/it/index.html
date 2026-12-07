@@ -105,9 +105,9 @@
 <li><a href="#about">Informazioni</a></li>
 <li><a href="#features">Caratteristiche</a></li>
 <li><a href="#gallery">Galleria</a></li>
-<li><a href="https://hladinomer.eu/QR/">QR</a></li>
+<!--- <li><a href="https://hladinomer.eu/QR/">QR</a></li>
 <li><a href="https://hladinomer.eu/AR/">AR</a></li>   
-          <li><a href="https://hladinomer.eu/NFC/">NFC</a></li> 
+          <li><a href="https://hladinomer.eu/NFC/">NFC</a></li> --->
 <li><a href="https://github.com/martinius96/hladinomer-studna-scripty/tree/master/examples/Tools_Integrations">Integrazioni</a></li>
 <a href="../"><img src="https://i.imgur.com/q5dsgvd.png" alt="England flag.png, 2,2kB" title="English" height="32" width="32"></a>
 <a href="../pt"><img src="https://i.imgur.com/PPmvgjk.png" alt="Portugal flag.png, 2,2kB" title="Portuguese (Brasil)" height="32" width="32"></a>
@@ -141,7 +141,7 @@
 <h2>Sistema di monitoraggio del livello dell'acqua con <span>Watmonitor</span></h2>
 <p>Per le famiglie e l'industria</p>
             <div class="d-flex">
-              <a href="https://hladinomer.eu/?lang=en" class="btn btn-primary rounded-pill">Prova Watmonitor</a>
+        <!---      <a href="https://hladinomer.eu/?lang=en" class="btn btn-primary rounded-pill">Prova Watmonitor</a> --->
 <a href="https://github.com/martinius96/hladinomer-studna-scripty/tree/master/examples/Hladinomer/HTTPS" class="btn btn-info rounded-pill">Esempi di nodi sensore</a>
               <a href="https://github.com/Your-IoT/Watmonitor/raw/refs/heads/main/Watmonitor_export.zip" class="btn btn-danger rounded-pill">Scaricamento</a>
             </div>
@@ -659,8 +659,8 @@ L'hardware può essere saldato direttamente al PCB o montato in connettori a pin
 <div class="faq-content">
 <p>
 <strong>Watmonitor ha due endpoint API JSON, accessibili tramite HTTP GET:</strong><br>
-• <a href="https://hladinomer.eu/json_output.php"><strong>json_output.php</strong></a> – fornisce <strong>i dati più recenti noti</strong> (utilizzati nativamente dallo scanner QR/visualizzazione AR).<br>
-• <a href="https://hladinomer.eu/json_output2.php"><strong>json_output2.php</strong></a> – fornisce <strong>tutti i dati registrati</strong> con la possibilità di inserire <strong>parametri GET</strong> per limitare i risultati (da–a), oppure tutti da, oppure tutti a.<br>
+• json_output.php – fornisce <strong>i dati più recenti noti</strong> (utilizzati nativamente dallo scanner QR/visualizzazione AR).<br>
+• json_output2.php – fornisce <strong>tutti i dati registrati</strong> con la possibilità di inserire <strong>parametri GET</strong> per limitare i risultati (da–a), oppure tutti da, oppure tutti a.<br>
 <strong>Gli endpoint consentono l'integrazione con altri sistemi abilitati all'automazione:</strong>
 Node-RED, Ignition SCADA, NetSuite, AWS IoT Core, ThingsBoard, Grafana, ELK Stack, Power BI, Tableau, Home Assistant ...
 Estendibile con webhook per l'automazione (Zapier, IFTTT, n8n, Microsoft Power Automate).
@@ -695,8 +695,7 @@ Estendibile con webhook per l'automazione (Zapier, IFTTT, n8n, Microsoft Power A
 <div class="faq-content">
 <p>
 Per inviare dati a Watmonitor, effettuare una richiesta HTTP POST al file
-<code>data.php</code> dell'host (ad esempio, <a href="https://hladinomer.eu/data.php">https://hladinomer.eu/data.php</a>)
-utilizzando la porta 80 o 443. Includere due parametri:
+<code>data.php</code> dell'host utilizzando la porta 80 o 443. Includere due parametri:
 <code>hodnota</code> (differenza di livello dell'acqua in cm, INT) e
 <code>token</code> (autorizzazione).
 La ​​richiesta deve includere l'intestazione
@@ -752,12 +751,12 @@ Sì, è possibile! Sul simulatore Wokwi sono disponibili degli esempi che permet
 
         <div class="col-lg-2 col-md-3 footer-links">
           <h4>Link utili</h4>
-          <ul>
+       <!---   <ul>
             <li><a href="https://hladinomer.eu/?lang=en">Interfaccia Watmonitor</a></li>
  <li><a href="https://hladinomer.eu/QR/">Scanner QR interfaccia</a></li>
             <li><a href="https://hladinomer.eu/AR/">Scena AR interfaccia</a></li>
             <li><a href="https://hladinomer.eu/NFC/">AR + NFC Scena</a></li>
-          </ul>
+          </ul> --->
         </div>
 
         <div class="col-lg-2 col-md-3 footer-links">
