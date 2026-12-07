@@ -105,9 +105,9 @@
 <li><a href="#about">O produkcie</a></li>
 <li><a href="#features">Funkcje</a></li>
 <li><a href="#gallery">Galeria</a></li>
-<li><a href="https://hladinomer.eu/QR/">QR</a></li>
+<!--- <li><a href="https://hladinomer.eu/QR/">QR</a></li>
 <li><a href="https://hladinomer.eu/AR/">AR</a></li> 
-<li><a href="https://hladinomer.eu/NFC/">NFC</a></li> 
+<li><a href="https://hladinomer.eu/NFC/">NFC</a></li> --->
 <li><a href="https://github.com/martinius96/hladinomer-studna-scripty/tree/master/examples/Tools_Integrations">Integracje</a></li>
 <a href="../"><img src="https://i.imgur.com/q5dsgvd.png" alt="England flag.png, 2,2kB" title="English" height="32" width="32"></a>
 <a href="../pt"><img src="https://i.imgur.com/PPmvgjk.png" alt="Portugal flag.png, 2,2kB" title="Portuguese (Brasil)" height="32" width="32"></a>
@@ -141,7 +141,7 @@
            <h2>Monitoruj poziom lub wysokość materiałów za pomocą <span>Watmonitor</span></h2>
 <p>Dla gospodarstw domowych, przemysłu i entuzjastów IoT</p>
             <div class="d-flex">
-<a href="https://hladinomer.eu/?lang=pl" class="btn btn-primary rounded-pill">Wypróbuj Watmonitor</a>
+<!--- <a href="https://hladinomer.eu/?lang=pl" class="btn btn-primary rounded-pill">Wypróbuj Watmonitor</a> --->
 <a href="https://github.com/martinius96/hladinomer-studna-scripty/tree/master/examples/Hladinomer/HTTPS" class="btn btn-info rounded-pill">Węzeł czujnika – oprogramowanie</a>
 <a href="https://github.com/Your-IoT/Watmonitor/raw/refs/heads/main/Watmonitor_export.zip" class="btn btn-danger rounded-pill">Pobierać</a>
               </div>
@@ -671,8 +671,8 @@ Aby móc uruchamiać <strong>skrypty PHP</strong> dla Watmonitora, serwer musi m
 <div class="faq-content">
 <p>
 <strong>Watmonitor ma dwa punkty końcowe API JSON – dostępne przez HTTP GET:</strong><br>
-• <a href="https://hladinomer.eu/json_output.php"><strong>json_output.php</strong></a> – dostarcza <strong>najnowsze znane dane</strong> (natywnie używane przez skaner QR / wizualizację AR).<br>
-• <a href="https://hladinomer.eu/json_output2.php"><strong>json_output2.php</strong></a> – dostarcza <strong>wszystkie zarejestrowane dane</strong> z opcją wprowadzania <strong>parametrów GET</strong> w celu ograniczenia wyników (od–do), wszystkich od lub wszystkich do.<br>
+• json_output.php – dostarcza <strong>najnowsze znane dane</strong> (natywnie używane przez skaner QR / wizualizację AR).<br>
+• json_output2.php – dostarcza <strong>wszystkie zarejestrowane dane</strong> z opcją wprowadzania <strong>parametrów GET</strong> w celu ograniczenia wyników (od–do), wszystkich od lub wszystkich do.<br>
 <strong>Punkty końcowe umożliwiają integrację z innymi systemami za pomocą automatyzacji Wsparcie:</strong>
 Node-RED, Ignition SCADA, NetSuite, AWS IoT Core, ThingsBoard, Grafana, ELK Stack, Power BI, Tableau, Home Assistant...
 Możliwość rozszerzenia o webhooki do automatyzacji (Zapier, IFTTT, n8n, Microsoft Power Automate).
@@ -711,8 +711,7 @@ Obie metody zapewniają <strong>porównywalne pomiary</strong>, odpowiednie dla 
 <h3>Jak wygląda wywołanie zwrotne w Watmonitorze?</h3>
 <div class="faq-content">
 <p>
-Aby wysłać dane do Watmonitora, wyślij żądanie HTTP POST do pliku hosta <code>data.php</code> (np. <a href="https://hladinomer.eu/data.php">https://hladinomer.eu/data.php</a>) używając portu 80 lub 443.
-Dołącz dwa parametry: <code>value</code> (różnica poziomu wody w cm, INT) i <code>token</code> (autoryzacja).
+Aby wysłać dane do Watmonitora, wyślij żądanie HTTP POST do pliku hosta <code>data.php</code> Dołącz dwa parametry: <code>hodnota</code> (różnica poziomu wody w cm, INT) i <code>token</code> (autoryzacja).
 Żądanie musi zawierać nagłówek <code>Content-Type: application/x-www-form-urlencoded</code>.
 Pomyślny zapis zwróci odpowiedź HTTP 200 z komunikatem <strong>OK</strong>. </p>
 </div>
@@ -767,12 +766,12 @@ Tak, to możliwe! W symulatorze Wokwi dostępne są przykłady umożliwiające p
 
         <div class="col-lg-2 col-md-3 footer-links">
        <h4>Ciekawe linki</h4>
-<ul>
+<!--- <ul>
 <li><a href="https://hladinomer.eu/?lang=pl">Interfejs Watchmonitor</a></li>
 <li><a href="https://hladinomer.eu/QR/">Statyczna wizualizacja QR</a></li>
 <li><a href="https://hladinomer.eu/AR/">Wizualizacja kuli AR</a></li>
 <li><a href="https://hladinomer.eu/NFC/">Wizualizacja AR + NFC</a></li>
-</ul>
+</ul> --->
         </div>
 
         <div class="col-lg-2 col-md-3 footer-links">
