@@ -104,9 +104,9 @@
 <li><a href="#about">Über</a></li>
 <li><a href="#features">Funktionen</a></li>
 <li><a href="#gallery">Galerie</a></li>
-<li><a href="https://hladinomer.eu/QR/">QR</a></li>
+<!--- <li><a href="https://hladinomer.eu/QR/">QR</a></li>
 <li><a href="https://hladinomer.eu/AR/">AR</a></li>
-          <li><a href="https://hladinomer.eu/NFC/">NFC</a></li> 
+          <li><a href="https://hladinomer.eu/NFC/">NFC</a></li> --->
           <li><a href="https://github.com/martinius96/hladinomer-studna-scripty/tree/master/examples/Tools_Integrations">Integrationen</a></li>
 <a href="../"><img src="https://i.imgur.com/q5dsgvd.png" alt="England flag.png, 2,2kB" title="English" height="32" width="32"></a>
 <a href="../pt"><img src="https://i.imgur.com/PPmvgjk.png" alt="Portugal flag.png, 2,2kB" title="Portuguese (Brasil)" height="32" width="32"></a>
@@ -140,7 +140,7 @@
             <h2>Überwachen Sie Ihren Wasserstand mit <span>Watmonitor</span></h2>
 <p>Für Heimanwender, Industrie-Enthusiasten und IoT-Begeisterte</p>
             <div class="d-flex">
-              <a href="https://hladinomer.eu/?lang=de" class="btn btn-primary rounded-pill">Versuchen Sie Watmonitor</a>
+          <!---    <a href="https://hladinomer.eu/?lang=de" class="btn btn-primary rounded-pill">Versuchen Sie Watmonitor</a> --->
               <a href="https://github.com/martinius96/hladinomer-studna-scripty/tree/master/examples/Hladinomer/HTTPS" class="btn btn-info rounded-pill">Beispiele für Sensorknoten</a>
               <a href="https://github.com/Your-IoT/Watmonitor/raw/refs/heads/main/Watmonitor_export.zip" class="btn btn-danger rounded-pill">Herunterladen</a>
             </div>
@@ -656,8 +656,8 @@ Die am häufigsten gestellten Fragen der Community werden unten beantwortet
 <div class="faq-content">
 <p>
 <strong>Watmonitor verfügt über zwei JSON-API-Endpunkte – erreichbar über HTTP GET:</strong><br>
-• <a href="https://hladinomer.eu/json_output.php"><strong>json_output.php</strong></a> – liefert <strong>die aktuellsten bekannten Daten</strong> (wird nativ von QR-Scannern/AR-Visualisierungen verwendet).<br>
-• <a href="https://hladinomer.eu/json_output2.php"><strong>json_output2.php</strong></a> – liefert <strong>alle aufgezeichneten Daten</strong> mit der Möglichkeit, <strong>GET-Parameter</strong> einzugeben, um die Ergebnisse (von–bis), alle von oder alle bis einzugrenzen.<br>
+• json_output.php – liefert <strong>die aktuellsten bekannten Daten</strong> (wird nativ von QR-Scannern/AR-Visualisierungen verwendet).<br>
+• json_output2.php – liefert <strong>alle aufgezeichneten Daten</strong> mit der Möglichkeit, <strong>GET-Parameter</strong> einzugeben, um die Ergebnisse (von–bis), alle von oder alle bis einzugrenzen.<br>
 <strong>Endpunkte ermöglichen die Integration in andere automatisierungsfähige Systeme:</strong>
 Node-RED, SAP, Ignition SCADA, NetSuite, AWS IoT Core, ThingsBoard, Grafana, ELK Stack, Power BI, Tableau, Home Assistant ...
 Erweiterbar mit Webhooks für die Automatisierung (Zapier, IFTTT, n8n, Microsoft Power Automate).
@@ -698,7 +698,7 @@ Bei einem <strong>Ultraschallsensor</strong> sendet er einen kurzen Triggerimpul
 <h3>Wie sieht der Callback auf Watmonitor aus?</h3>
 <div class="faq-content">
 <p>
-Um Daten an Watmonitor zu senden, senden Sie eine HTTP-POST-Anfrage an die Datei data.php des Hosts (z. B.: https://hladinomer.eu/data.php) über Port 80 oder 443. Geben Sie zwei Parameter an:
+Um Daten an Watmonitor zu senden, senden Sie eine HTTP-POST-Anfrage an die Datei data.php des Hosts über Port 80 oder 443. Geben Sie zwei Parameter an:
 <code>hodnota</code> (Wasserstandsdifferenz in cm, INT) und
 <code>token</code> (Autorisierung).
 Die Anfrage muss den Header <code>Content-Type: application/x-www-form-urlencoded</code> enthalten.
@@ -753,13 +753,13 @@ Bei erfolgreicher Übertragung erhalten Sie die HTTP-200-Antwort mit dem Statusc
 
         <div class="col-lg-2 col-md-3 footer-links">
           <h4>Nützliche Links</h4>
-          <ul>
+      <!---    <ul>
             <li><a href="https://hladinomer.eu/?lang=de">Watmonitor-Schnittstelle</a></li>
  <li><a href="https://hladinomer.eu/QR/">QR-Scanner Schnittstelle</a></li>
             <li><a href="https://hladinomer.eu/AR/">AR-Szene Schnittstelle</a></li>
             <li><a href="https://hladinomer.eu/NFC/">AR-Szene + NFC</a></li>
             <li><a href="https://hladinomer.eu/IBC/">AR-Szene + IBC</a></li>
-          </ul>
+          </ul> --->
         </div>
 
         <div class="col-lg-2 col-md-3 footer-links">
