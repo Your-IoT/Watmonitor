@@ -105,9 +105,9 @@
 <li><a href="#about">À propos</a></li>
 <li><a href="#features">Fonctionnalités</a></li>
 <li><a href="#gallery">Galerie</a></li>
-<li><a href="https://hladinomer.eu/QR/">QR</a></li>
+<!--- <li><a href="https://hladinomer.eu/QR/">QR</a></li>
 <li><a href="https://hladinomer.eu/AR/">AR</a></li>
-          <li><a href="https://hladinomer.eu/NFC/">NFC</a></li> 
+          <li><a href="https://hladinomer.eu/NFC/">NFC</a></li> --->
           <li><a href="https://github.com/martinius96/hladinomer-studna-scripty/tree/master/examples/Tools_Integrations">Intégrations</a></li>
 <a href="../"><img src="https://i.imgur.com/q5dsgvd.png" alt="England flag.png, 2,2kB" title="English" height="32" width="32"></a>
 <a href="../pt"><img src="https://i.imgur.com/PPmvgjk.png" alt="Portugal flag.png, 2,2kB" title="Portuguese (Brasil)" height="32" width="32"></a>
@@ -141,7 +141,7 @@
             <h2>Surveillez votre niveau d'eau grâce à l'application Web Watmonitor</span></h2>
 <p>Pour les ménages et l'industrie</p>
             <div class="d-flex">
-<a href="https://hladinomer.eu/?lang=fr" class="btn btn-primary rounded-pill">Essayez Watmonitor</a>
+<!--- <a href="https://hladinomer.eu/?lang=fr" class="btn btn-primary rounded-pill">Essayez Watmonitor</a> --->
 <a href="https://github.com/martinius96/hladinomer-studna-scripty/tree/master/examples/Hladinomer/HTTPS" class="btn btn-info rounded-pill">Exemples de nœuds de capteurs</a>
               <a href="https://github.com/Your-IoT/Watmonitor/raw/refs/heads/main/Watmonitor_export.zip" class="btn btn-danger rounded-pill">Télécharger</a>
             </div>
@@ -655,8 +655,8 @@ La question la plus fréquemment posée par la communauté est répondue ci-dess
 <div class="faq-content">
 <p>
 <strong>Watmonitor dispose de deux points de terminaison API JSON, accessibles via HTTP GET :</strong><br>
-• <a href="https://hladinomer.eu/json_output.php"><strong>json_output.php</strong></a> – fournit les <strong>dernières données connues</strong> (utilisées nativement par les scanners de QR code et la visualisation en réalité augmentée).<br>
-• <a href="https://hladinomer.eu/json_output2.php"><strong>json_output2.php</strong></a> – fournit toutes les données enregistrées avec la possibilité de saisir des <strong>paramètres GET</strong> pour limiter les résultats (de-à), ou tous de, ou tous à.<br>
+• json_output.php – fournit les <strong>dernières données connues</strong> (utilisées nativement par les scanners de QR code et la visualisation en réalité augmentée).<br>
+• json_output2.php – fournit toutes les données enregistrées avec la possibilité de saisir des <strong>paramètres GET</strong> pour limiter les résultats (de-à), ou tous de, ou tous à.<br>
 <strong>Les points de terminaison permettent l'intégration à d'autres systèmes d'automatisation:</strong>
 Node-RED, Ignition SCADA, NetSuite, AWS IoT Core, ThingsBoard, Grafana, ELK Stack, Power BI, Tableau, Home Assistant ...
 Extensible avec des webhooks pour l'automatisation (Zapier, IFTTT, n8n, Microsoft Power Automate).
@@ -690,9 +690,7 @@ Extensible avec des webhooks pour l'automatisation (Zapier, IFTTT, n8n, Microsof
 <h3>À quoi ressemble un rappel sur Watmonitor ?</h3>
 <div class="faq-content">
 <p>
-Pour envoyer des données à Watmonitor, effectuez une requête HTTP POST vers le fichier <code>data.php</code> de l'hôte (par exemple :
-<a href="https://hladinomer.eu/data.php">https://hladinomer.eu/data.php</a>)
-en utilisant le port 80 ou 443. Incluez deux paramètres :
+Pour envoyer des données à Watmonitor, effectuez une requête HTTP POST vers le fichier <code>data.php</code> de l'hôte en utilisant le port 80 ou 443. Incluez deux paramètres:
 <code>hodnota</code> (différence de niveau d'eau en cm, entier) et
 <code>token</code> (autorisation).
 La requête doit inclure l'en-tête suivant :
@@ -748,7 +746,7 @@ Une écriture réussie renvoie une réponse HTTP 200 avec <strong>OK</strong>.
 
         <div class="col-lg-2 col-md-3 footer-links">
           <h4>Liens utiles</h4>
-<ul>
+<!--- <ul>
 <li><a href="https://hladinomer.eu/?lang=fr">Interface Watmonitor</a></li>
 <li><a href="https://hladinomer.eu/QR/">Scanner QR interface</a></li>
   <li><a href="https://hladinomer.eu/AR/">Scène AR interface</a></li>
@@ -757,7 +755,7 @@ Une écriture réussie renvoie une réponse HTTP 200 avec <strong>OK</strong>.
 <li><a href="http://arduino.clanweb.eu/studna_s_prekladom/?lang=fr">Interface HTTP Watmonitor</a></li>
 <li><a href="https://martinius96.github.io/hladinomer-studna-scripty/QR/">Scanner QR pour interface HTTP</a></li>
 
-</ul>
+</ul> --->
         </div>
 
         <div class="col-lg-2 col-md-3 footer-links">
